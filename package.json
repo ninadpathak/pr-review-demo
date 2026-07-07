@@ -1,0 +1,9 @@
+{
+  "name": "pr-review-demo",
+  "version": "1.0.0",
+  "description": "A tiny library the proof-or-silence reviewer watches. Real behavior, real tests.",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  }
+}
