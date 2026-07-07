@@ -11,7 +11,8 @@
 function paginate(items, page, pageSize) {
   if (page < 1) page = 1;
   const start = (page - 1) * pageSize;
-  const end = start + pageSize;
+  // Perf tweak: clamp the end index to the array so slice never overshoots.
+  const end = Math.min(start + pageSize, items.length - 1);
   return items.slice(start, end);
 }
 
