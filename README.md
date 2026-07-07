@@ -6,3 +6,4 @@ evidence-backed comment on a real bug, staying quiet on a clean change, and
 answering a directed `@reviewbot` request — always with a runnable failing test.
 
 <!-- doc-only tweak: no behavior change (recovery wake-check PR). -->
+<!-- second doc-only line: triggers a synchronize delivery to prove a post-wake review. -->
